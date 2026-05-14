@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "dashboard": "ড্যাশবোর্ড",
+    "profile": "প্রোফাইল",
+    "logout": "লগআউট",
+    "landing": "হোম",
+    "search": "খুঁজুন",
+    "notifications": "বিজ্ঞপ্তি",
+    "settings": "সেটিংস",
+    "changePassword": "পাসওয়ার্ড পরিবর্তন",
+    "help": "সাহায্য",
+    "faq": "সাধারণ প্রশ্ন",
+    "tickets": "সাপোর্ট",
+    "about": "সম্পর্কে",
+    "contact": "যোগাযোগ",
+    "privacy": "গোপনীয়তা",
+    "terms": "শর্তাবলী",
+    "home": "হোম",
+    "wallet": "ওয়ালেট",
+    "cart": "কার্ট",
+    "orders": "অর্ডার",
+    "account": "অ্যাকাউন্ট"
+  },
+  "auth": {
+    "login": "লগইন",
+    "register": "নিবন্ধন",
+    "logout": "লগআউট",
+    "forgotPassword": "পাসওয়ার্ড ভুলে গেছেন",
+    "resetPassword": "পাসওয়ার্ড রিসেট",
+    "email": "ইমেইল",
+    "password": "পাসওয়ার্ড",
+    "confirmPassword": "পাসওয়ার্ড নিশ্চিত করুন",
+    "name": "পূর্ণ নাম",
+    "rememberMe": "মনে রাখুন",
+    "noAccount": "অ্যাকাউন্ট নেই?",
+    "hasAccount": "ইতিমধ্যে অ্যাকাউন্ট আছে?",
+    "signUp": "সাইন আপ",
+    "signIn": "সাইন ইন",
+    "continueWithGoogle": "গুগল দিয়ে চালিয়ে যান",
+    "continueWithFacebook": "ফেসবুক দিয়ে চালিয়ে যান",
+    "orContinueWith": "অথবা চালিয়ে যান",
+    "sendResetLink": "রিসেট লিংক পাঠান",
+    "backToLogin": "লগইনে ফিরুন",
+    "newPassword": "নতুন পাসওয়ার্ড"
+  },
+  "profile": {
+    "title": "প্রোফাইল",
+    "editProfile": "প্রোফাইল সম্পাদনা",
+    "updateProfile": "প্রোফাইল আপডেট",
+    "bio": "বায়ো",
+    "avatar": "প্রোফাইল ফটো",
+    "changePhoto": "ছবি পরিবর্তন",
+    "saveChanges": "পরিবর্তন সংরক্ষণ",
+    "cancel": "বাতিল"
+  },
+  "dashboard": {
+    "title": "ড্যাশবোর্ড",
+    "welcome": "স্বাগতম",
+    "totalUsers": "মোট ব্যবহারকারী",
+    "activeSessions": "সক্রিয় সেশন",
+    "notifications": "বিজ্ঞপ্তি",
+    "recentActivity": "সাম্প্রতিক কার্যকলাপ"
+  },
+  "common": {
+    "loading": "লোড হচ্ছে...",
+    "save": "সংরক্ষণ",
+    "cancel": "বাতিল",
+    "delete": "মুছুন",
+    "edit": "সম্পাদনা",
+    "back": "পিছনে",
+    "next": "পরবর্তী",
+    "submit": "জমা দিন",
+    "close": "বন্ধ",
+    "search": "খুঁজুন",
+    "noData": "কোনো তথ্য নেই",
+    "error": "কিছু একটা ভুল হয়েছে",
+    "retry": "আবার চেষ্টা করুন",
+    "offline": "আপনি অফলাইনে আছেন",
+    "offlineMessage": "আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন"
+  },
+  "validation": {
+    "required": "এই ক্ষেত্রটি প্রয়োজনীয়",
+    "invalidEmail": "একটি বৈধ ইমেইল প্রবেশ করুন",
+    "minPassword": "পাসওয়ার্ড কমপক্ষে ৮ অক্ষর হতে হবে",
+    "passwordMatch": "পাসওয়ার্ড মিলছে না",
+    "maxFileSize": "ফাইলের আকার ২ এমবির বেশি হতে পারবে না",
+    "invalidFileType": "শুধুমাত্র JPG এবং PNG ফাইল অনুমোদিত",
+    "minName": "নাম কমপক্ষে ২ অক্ষর হতে হবে"
+  },
+  "notification": {
+    "title": "বিজ্ঞপ্তি",
+    "empty": "এখনো কোনো বিজ্ঞপ্তি নেই",
+    "markAllRead": "সব পড়া হিসেবে চিহ্নিত করুন",
+    "clearAll": "সব মুছুন"
+  },
+  "theme": {
+    "light": "আলো",
+    "dark": "অন্ধকার",
+    "toggle": "থিম পরিবর্তন"
+  },
+  "language": {
+    "en": "English",
+    "bn": "বাংলা",
+    "select": "ভাষা নির্বাচন"
+  },
+  "landing": {
+    "hero": "দ্রুত তৈরি করুন",
+    "heroHighlight": "PWA Galaxy দিয়ে",
+    "heroSub": "অথেন্টিকেশন, i18n, পুশ নোটিফিকেশনসহ প্রোডাকশন-রেডি React PWA টেমপ্লেট।",
+    "getStarted": "শুরু করুন",
+    "learnMore": "আরো জানুন",
+    "features": "বৈশিষ্ট্য",
+    "featuresAuth": "JWT অথেন্টিকেশন",
+    "featuresAuthDesc": "রিফ্রেশ ফ্লো সহ সুরক্ষিত টোকেন-ভিত্তিক অথ",
+    "featuresPwa": "PWA প্রস্তুত",
+    "featuresPwaDesc": "ইনস্টলযোগ্য, অফলাইন-সক্ষম, পুশ নোটিফিকেশন",
+    "featuresI18n": "বহু-ভাষা",
+    "featuresI18nDesc": "ইংরেজি এবং বাংলা সহ বিল্ট-ইন i18n"
+  },
+  "error": {
+    "notFound": "পেজ পাওয়া যায়নি",
+    "notFoundMessage": "আপনি যে পেজটি খুঁজছেন সেটি বিদ্যমান নেই।",
+    "goHome": "হোমে যান",
+    "somethingWrong": "কিছু একটা ভুল হয়েছে",
+    "tryAgain": "আবার চেষ্টা করুন"
+  }
+}

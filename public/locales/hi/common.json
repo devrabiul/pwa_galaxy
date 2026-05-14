@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "profile": "प्रोफ़ाइल",
+    "logout": "लॉगआउट",
+    "landing": "होम",
+    "search": "खोजें",
+    "notifications": "अलर्ट",
+    "settings": "सेटिंग्स",
+    "changePassword": "पासवर्ड बदलें",
+    "help": "सहायता",
+    "faq": "सामान्य प्रश्न",
+    "tickets": "समर्थन",
+    "about": "के बारे में",
+    "contact": "संपर्क",
+    "privacy": "गोपनीयता",
+    "terms": "शर्तें",
+    "home": "होम",
+    "wallet": "वॉलेट",
+    "cart": "कार्ट",
+    "orders": "ऑर्डर",
+    "account": "खाता"
+  },
+  "auth": {
+    "login": "लॉगिन",
+    "register": "पंजीकरण",
+    "logout": "लॉगआउट",
+    "forgotPassword": "पासवर्ड भूल गए",
+    "resetPassword": "पासवर्ड रीसेट",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "confirmPassword": "पासवर्ड की पुष्टि करें",
+    "name": "पूरा नाम",
+    "rememberMe": "मुझे याद रखें",
+    "noAccount": "खाता नहीं है?",
+    "hasAccount": "पहले से खाता है?",
+    "signUp": "साइन अप",
+    "signIn": "साइन इन",
+    "continueWithGoogle": "Google से जारी रखें",
+    "continueWithFacebook": "Facebook से जारी रखें",
+    "orContinueWith": "या इसके साथ जारी रखें",
+    "sendResetLink": "रीसेट लिंक भेजें",
+    "backToLogin": "लॉगिन पर वापस",
+    "newPassword": "नया पासवर्ड"
+  },
+  "profile": {
+    "title": "प्रोफ़ाइल",
+    "editProfile": "प्रोफ़ाइल संपादित करें",
+    "updateProfile": "प्रोफ़ाइल अपडेट",
+    "bio": "परिचय",
+    "avatar": "प्रोफ़ाइल फ़ोटो",
+    "changePhoto": "फ़ोटो बदलें",
+    "saveChanges": "परिवर्तन सहेजें",
+    "cancel": "रद्द करें"
+  },
+  "dashboard": {
+    "title": "डैशबोर्ड",
+    "welcome": "स्वागत है",
+    "totalUsers": "कुल उपयोगकर्ता",
+    "activeSessions": "सक्रिय सत्र",
+    "notifications": "सूचनाएं",
+    "recentActivity": "हालिया गतिविधि"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "back": "वापस",
+    "next": "अगला",
+    "submit": "सबमिट करें",
+    "close": "बंद करें",
+    "search": "खोजें",
+    "noData": "कोई डेटा नहीं",
+    "error": "कुछ गलत हुआ",
+    "retry": "पुनः प्रयास करें",
+    "offline": "आप ऑफलाइन हैं",
+    "offlineMessage": "अपना इंटरनेट कनेक्शन जांचें"
+  },
+  "validation": {
+    "required": "यह फ़ील्ड आवश्यक है",
+    "invalidEmail": "कृपया एक वैध ईमेल दर्ज करें",
+    "minPassword": "पासवर्ड कम से कम 8 अक्षर का होना चाहिए",
+    "passwordMatch": "पासवर्ड मेल नहीं खाते",
+    "maxFileSize": "फ़ाइल का आकार 2MB से अधिक नहीं होना चाहिए",
+    "invalidFileType": "केवल JPG और PNG फ़ाइलें अनुमत हैं",
+    "minName": "नाम कम से कम 2 अक्षर का होना चाहिए"
+  },
+  "notification": {
+    "title": "सूचनाएं",
+    "empty": "अभी कोई सूचना नहीं",
+    "markAllRead": "सभी को पढ़ा हुआ चिह्नित करें",
+    "clearAll": "सब साफ करें"
+  },
+  "theme": {
+    "light": "हल्का",
+    "dark": "गहरा",
+    "toggle": "थीम बदलें"
+  },
+  "language": {
+    "en": "English",
+    "bn": "বাংলা",
+    "ar": "عربي",
+    "fr": "Français",
+    "hi": "हिंदी",
+    "select": "भाषा चुनें"
+  },
+  "error": {
+    "notFound": "पृष्ठ नहीं मिला",
+    "notFoundMessage": "जो पृष्ठ आप ढूंढ रहे हैं वह मौजूद नहीं है।",
+    "goHome": "होम पर जाएं",
+    "somethingWrong": "कुछ गलत हुआ",
+    "tryAgain": "पुनः प्रयास करें"
+  }
+}

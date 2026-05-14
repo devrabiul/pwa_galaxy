@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "logout": "Logout",
+    "landing": "Home",
+    "search": "Search",
+    "notifications": "Alerts",
+    "settings": "Settings",
+    "changePassword": "Change Password",
+    "help": "Help",
+    "faq": "FAQ",
+    "tickets": "Support",
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "home": "Home",
+    "wallet": "Wallet",
+    "cart": "Cart",
+    "orders": "Orders",
+    "account": "Account"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "forgotPassword": "Forgot Password",
+    "resetPassword": "Reset Password",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Full Name",
+    "rememberMe": "Remember me",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUp": "Sign up",
+    "signIn": "Sign in",
+    "continueWithGoogle": "Continue with Google",
+    "continueWithFacebook": "Continue with Facebook",
+    "orContinueWith": "Or continue with",
+    "sendResetLink": "Send Reset Link",
+    "backToLogin": "Back to Login",
+    "newPassword": "New Password"
+  },
+  "profile": {
+    "title": "Profile",
+    "editProfile": "Edit Profile",
+    "updateProfile": "Update Profile",
+    "bio": "Bio",
+    "avatar": "Profile Photo",
+    "changePhoto": "Change Photo",
+    "saveChanges": "Save Changes",
+    "cancel": "Cancel"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "totalUsers": "Total Users",
+    "activeSessions": "Active Sessions",
+    "notifications": "Notifications",
+    "recentActivity": "Recent Activity"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "close": "Close",
+    "search": "Search",
+    "noData": "No data available",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "offline": "You are offline",
+    "offlineMessage": "Please check your internet connection"
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email",
+    "minPassword": "Password must be at least 8 characters",
+    "passwordMatch": "Passwords do not match",
+    "maxFileSize": "File size must not exceed 2MB",
+    "invalidFileType": "Only JPG and PNG files are allowed",
+    "minName": "Name must be at least 2 characters"
+  },
+  "notification": {
+    "title": "Notifications",
+    "empty": "No notifications yet",
+    "markAllRead": "Mark all as read",
+    "clearAll": "Clear all"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "toggle": "Toggle theme"
+  },
+  "language": {
+    "en": "English",
+    "bn": "বাংলা",
+    "select": "Select Language"
+  },
+  "landing": {
+    "hero": "Build faster with",
+    "heroHighlight": "PWA Galaxy",
+    "heroSub": "A production-ready React PWA template with auth, i18n, push notifications, and more.",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+    "features": "Features",
+    "featuresAuth": "JWT Authentication",
+    "featuresAuthDesc": "Secure token-based auth with refresh flow",
+    "featuresPwa": "PWA Ready",
+    "featuresPwaDesc": "Installable, offline-capable, push notifications",
+    "featuresI18n": "Multi-language",
+    "featuresI18nDesc": "Built-in i18n with English and Bangla"
+  },
+  "error": {
+    "notFound": "Page Not Found",
+    "notFoundMessage": "The page you are looking for does not exist.",
+    "goHome": "Go Home",
+    "somethingWrong": "Something went wrong",
+    "tryAgain": "Try again"
+  }
+}

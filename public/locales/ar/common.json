@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "profile": "الملف الشخصي",
+    "logout": "تسجيل الخروج",
+    "landing": "الرئيسية",
+    "search": "بحث",
+    "notifications": "تنبيهات",
+    "settings": "الإعدادات",
+    "changePassword": "تغيير كلمة المرور",
+    "help": "المساعدة",
+    "faq": "الأسئلة الشائعة",
+    "tickets": "الدعم",
+    "about": "حول",
+    "contact": "اتصل بنا",
+    "privacy": "الخصوصية",
+    "terms": "الشروط",
+    "home": "الرئيسية",
+    "wallet": "المحفظة",
+    "cart": "السلة",
+    "orders": "الطلبات",
+    "account": "الحساب"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "logout": "تسجيل الخروج",
+    "forgotPassword": "نسيت كلمة المرور",
+    "resetPassword": "إعادة تعيين كلمة المرور",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "name": "الاسم الكامل",
+    "rememberMe": "تذكرني",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "signUp": "إنشاء حساب",
+    "signIn": "تسجيل الدخول",
+    "continueWithGoogle": "المتابعة مع Google",
+    "continueWithFacebook": "المتابعة مع Facebook",
+    "orContinueWith": "أو المتابعة بـ",
+    "sendResetLink": "إرسال رابط الإعادة",
+    "backToLogin": "العودة لتسجيل الدخول",
+    "newPassword": "كلمة المرور الجديدة"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "editProfile": "تعديل الملف",
+    "updateProfile": "تحديث الملف",
+    "bio": "نبذة عني",
+    "avatar": "الصورة الشخصية",
+    "changePhoto": "تغيير الصورة",
+    "saveChanges": "حفظ التغييرات",
+    "cancel": "إلغاء"
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "welcome": "مرحباً",
+    "totalUsers": "إجمالي المستخدمين",
+    "activeSessions": "الجلسات النشطة",
+    "notifications": "الإشعارات",
+    "recentActivity": "النشاط الأخير"
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "back": "رجوع",
+    "next": "التالي",
+    "submit": "إرسال",
+    "close": "إغلاق",
+    "search": "بحث",
+    "noData": "لا توجد بيانات",
+    "error": "حدث خطأ ما",
+    "retry": "إعادة المحاولة",
+    "offline": "أنت غير متصل",
+    "offlineMessage": "يرجى التحقق من اتصالك بالإنترنت"
+  },
+  "validation": {
+    "required": "هذا الحقل مطلوب",
+    "invalidEmail": "يرجى إدخال بريد إلكتروني صحيح",
+    "minPassword": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل",
+    "passwordMatch": "كلمتا المرور غير متطابقتين",
+    "maxFileSize": "يجب ألا يتجاوز حجم الملف 2 ميغابايت",
+    "invalidFileType": "يُسمح فقط بملفات JPG و PNG",
+    "minName": "يجب أن يتكون الاسم من حرفين على الأقل"
+  },
+  "notification": {
+    "title": "الإشعارات",
+    "empty": "لا توجد إشعارات بعد",
+    "markAllRead": "تحديد الكل كمقروء",
+    "clearAll": "مسح الكل"
+  },
+  "theme": {
+    "light": "فاتح",
+    "dark": "داكن",
+    "toggle": "تبديل السمة"
+  },
+  "language": {
+    "en": "English",
+    "bn": "বাংলা",
+    "ar": "عربي",
+    "fr": "Français",
+    "hi": "हिंदी",
+    "select": "اختر اللغة"
+  },
+  "error": {
+    "notFound": "الصفحة غير موجودة",
+    "notFoundMessage": "الصفحة التي تبحث عنها غير موجودة.",
+    "goHome": "الذهاب للرئيسية",
+    "somethingWrong": "حدث خطأ ما",
+    "tryAgain": "حاول مجدداً"
+  }
+}

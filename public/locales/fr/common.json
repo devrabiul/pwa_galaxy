@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "profile": "Profil",
+    "logout": "Déconnexion",
+    "landing": "Accueil",
+    "search": "Chercher",
+    "notifications": "Alertes",
+    "settings": "Paramètres",
+    "changePassword": "Changer le mot de passe",
+    "help": "Aide",
+    "faq": "FAQ",
+    "tickets": "Support",
+    "about": "À propos",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "home": "Accueil",
+    "wallet": "Portefeuille",
+    "cart": "Panier",
+    "orders": "Commandes",
+    "account": "Compte"
+  },
+  "auth": {
+    "login": "Connexion",
+    "register": "Inscription",
+    "logout": "Déconnexion",
+    "forgotPassword": "Mot de passe oublié",
+    "resetPassword": "Réinitialiser le mot de passe",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "name": "Nom complet",
+    "rememberMe": "Se souvenir de moi",
+    "noAccount": "Pas de compte ?",
+    "hasAccount": "Déjà un compte ?",
+    "signUp": "S'inscrire",
+    "signIn": "Se connecter",
+    "continueWithGoogle": "Continuer avec Google",
+    "continueWithFacebook": "Continuer avec Facebook",
+    "orContinueWith": "Ou continuer avec",
+    "sendResetLink": "Envoyer le lien",
+    "backToLogin": "Retour à la connexion",
+    "newPassword": "Nouveau mot de passe"
+  },
+  "profile": {
+    "title": "Profil",
+    "editProfile": "Modifier le profil",
+    "updateProfile": "Mettre à jour",
+    "bio": "Biographie",
+    "avatar": "Photo de profil",
+    "changePhoto": "Changer la photo",
+    "saveChanges": "Enregistrer",
+    "cancel": "Annuler"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "welcome": "Bienvenue",
+    "totalUsers": "Total utilisateurs",
+    "activeSessions": "Sessions actives",
+    "notifications": "Notifications",
+    "recentActivity": "Activité récente"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "back": "Retour",
+    "next": "Suivant",
+    "submit": "Soumettre",
+    "close": "Fermer",
+    "search": "Rechercher",
+    "noData": "Aucune donnée",
+    "error": "Une erreur est survenue",
+    "retry": "Réessayer",
+    "offline": "Vous êtes hors ligne",
+    "offlineMessage": "Vérifiez votre connexion internet"
+  },
+  "validation": {
+    "required": "Ce champ est obligatoire",
+    "invalidEmail": "Veuillez entrer un e-mail valide",
+    "minPassword": "Le mot de passe doit comporter au moins 8 caractères",
+    "passwordMatch": "Les mots de passe ne correspondent pas",
+    "maxFileSize": "La taille du fichier ne doit pas dépasser 2 Mo",
+    "invalidFileType": "Seuls les fichiers JPG et PNG sont autorisés",
+    "minName": "Le nom doit comporter au moins 2 caractères"
+  },
+  "notification": {
+    "title": "Notifications",
+    "empty": "Aucune notification",
+    "markAllRead": "Tout marquer comme lu",
+    "clearAll": "Tout effacer"
+  },
+  "theme": {
+    "light": "Clair",
+    "dark": "Sombre",
+    "toggle": "Changer le thème"
+  },
+  "language": {
+    "en": "English",
+    "bn": "বাংলা",
+    "ar": "عربي",
+    "fr": "Français",
+    "hi": "हिंदी",
+    "select": "Choisir la langue"
+  },
+  "error": {
+    "notFound": "Page introuvable",
+    "notFoundMessage": "La page que vous cherchez n'existe pas.",
+    "goHome": "Accueil",
+    "somethingWrong": "Une erreur est survenue",
+    "tryAgain": "Réessayer"
+  }
+}

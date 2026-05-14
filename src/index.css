@@ -1,0 +1,221 @@
+@import "tailwindcss";
+@import "intl-tel-input/dist/css/intlTelInput.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary-50: #eef2ff;
+  --color-primary-100: #e0e7ff;
+  --color-primary-200: #c7d2fe;
+  --color-primary-300: #a5b4fc;
+  --color-primary-400: #818cf8;
+  --color-primary-500: #6366f1;
+  --color-primary-600: #4f46e5;
+  --color-primary-700: #4338ca;
+  --color-primary-800: #3730a3;
+  --color-primary-900: #312e81;
+  --color-primary-950: #1e1b4b;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ─── Reset ──────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overscroll-behavior: none;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Light mode desktop backdrop */
+  background-color: #e9e9eb;
+}
+
+/* Dark mode desktop backdrop */
+.dark body {
+  background-color: #0c0c0e;
+}
+
+/* ─── Phone Shell ────────────────────────────────── */
+#root {
+  max-width: 430px;
+  height: 100dvh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  background-color: #f9fafb;
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.08),
+    0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.dark #root {
+  background-color: #0c0c0e;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.04),
+    0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* ─── Scrollable content areas ───────────────────── */
+.scroll-area {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ─── Thin scrollbar ─────────────────────────────── */
+::-webkit-scrollbar { width: 2px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.12);
+  border-radius: 1px;
+}
+.dark ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.08); }
+
+/* ─── Safe area insets (notch / home bar) ─────────── */
+.safe-top    { padding-top: env(safe-area-inset-top); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+
+/* ─────────────────────────────────────────────────────
+   intl-tel-input — theme overrides
+   The library wraps the <input> with a div.iti.phone-iti.
+   We use CSS variables for colors and specific rules for
+   sizing/shape to match our design system.
+   ───────────────────────────────────────────────────── */
+
+/* Light mode CSS variable overrides */
+.phone-iti {
+  --iti-border-color: #cbd5e1;        /* slate-300 */
+  --iti-hover-color: #f8fafc;         /* slate-50  */
+  --iti-dropdown-bg: #ffffff;
+  --iti-icon-color: #94a3b8;          /* slate-400 */
+  --iti-border-width: 1px;
+  --iti-spacer-horizontal: 12px;
+}
+
+/* Dark mode CSS variable overrides */
+.dark .phone-iti {
+  --iti-border-color: rgba(255, 255, 255, 0.1);
+  --iti-hover-color: rgba(255, 255, 255, 0.05);
+  --iti-dropdown-bg: #1e293b;         /* slate-800 */
+  --iti-icon-color: #475569;          /* slate-600 */
+}
+
+/* ── Input field ────────────────────────────── */
+.phone-iti input.iti__tel-input {
+  width: 100% !important;
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  font-size: 14px;
+  color: #0f172a;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.dark .phone-iti input.iti__tel-input {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+.phone-iti input.iti__tel-input::placeholder {
+  color: #94a3b8;
+}
+
+.phone-iti input.iti__tel-input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+/* ── Error state ────────────────────────────── */
+.phone-iti.phone-iti--error input.iti__tel-input {
+  border-color: #ef4444 !important;
+}
+
+.phone-iti.phone-iti--error input.iti__tel-input:focus {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2) !important;
+}
+
+/* ── Flag/dial-code button ──────────────────── */
+.phone-iti .iti__selected-country {
+  border-radius: 7px 0 0 7px;
+}
+
+.dark .phone-iti .iti__selected-dial-code {
+  color: #94a3b8;
+}
+
+/* ── Dropdown panel ─────────────────────────── */
+.phone-iti .iti__dropdown-content {
+  border-radius: 14px !important;
+  border: none !important;
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.06),
+    0 12px 40px rgba(0, 0, 0, 0.12) !important;
+  margin-top: 4px !important;
+  overflow: hidden !important;
+}
+
+.dark .phone-iti .iti__dropdown-content {
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.06),
+    0 12px 40px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* ── Search box inside dropdown ─────────────── */
+.phone-iti .iti__search-input {
+  font-size: 13px !important;
+  border-radius: 0 !important;
+  border-top: none !important;
+  border-inline: none !important;
+}
+
+.phone-iti .iti__search-input-wrapper {
+  border-bottom: 1px solid #f1f5f9 !important;
+}
+
+.dark .phone-iti .iti__search-input-wrapper {
+  border-bottom-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+.dark .phone-iti .iti__search-input {
+  background: #1e293b !important;
+  color: #f1f5f9 !important;
+}
+
+/* ── Country list typography ─────────────────── */
+.phone-iti .iti__country-name {
+  font-size: 13px;
+}
+
+.phone-iti .iti__dial-code {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.dark .phone-iti .iti__dial-code {
+  color: #475569;
+}
+
+/* ── Country list max-height ─────────────────── */
+.phone-iti .iti__country-list {
+  max-height: 200px !important;
+}
